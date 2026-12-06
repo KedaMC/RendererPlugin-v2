@@ -47,8 +47,8 @@ android {
             resValue("string", "config", buildJsonValue {
                 renderer(
                     displayName = "LTW Renderer",
-                    rendererId = "opengles3",
-                    rendererGLPath = "libltw.so",
+                    rendererId = "opengles3_ltw",
+                    rendererGLPath = nativePath("libltw.so"),
                     rendererEGLPath = nativePath("libltw.so"),
                     dlopenLibPaths = emptyList(),
                     env = buildEnvs {
@@ -70,11 +70,11 @@ android {
 
                 boatEnv {
                     put("LIBGL_ES", "3")
-                    put("POJAV_RENDERER", "opengles3")
+                    put("POJAV_RENDERER", "opengles3_ltw")
                 }
                 pojavEnv {
                     put("LIBGL_ES", "3")
-                    put("POJAV_RENDERER", "opengles3")
+                    put("POJAV_RENDERER", "opengles3_ltw")
                 }
             })
         }
