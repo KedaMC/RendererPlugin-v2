@@ -4,6 +4,7 @@ on:
   push:
     branches:
       - "driver/**"
+      - "Renderer/**"
   workflow_dispatch:
 
 permissions:
